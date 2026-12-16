@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Záloha aplikace (Android 11 a starší): token administrace
+     ze správy hlášení (v0.10.17) se nikdy nezálohuje. -->
+<full-backup-content>
+    <exclude domain="sharedpref" path="admin.xml" />
+</full-backup-content>

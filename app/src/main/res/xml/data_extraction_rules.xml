@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Záloha a přenos na nové zařízení (Android 12+): token
+     administrace ze správy hlášení (v0.10.17) se nikdy
+     nezálohuje ani nepřenáší. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="admin.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="admin.xml" />
+    </device-transfer>
+</data-extraction-rules>

@@ -1,0 +1,49 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'cz.marek.cenyupumpy'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'cz.marek.cenyupumpy'
+        minSdk 26
+        targetSdk 36
+        versionCode 63
+        versionName '0.10.34'
+    }
+
+    buildTypes {
+        debug {
+            minifyEnabled false
+        }
+        release {
+            minifyEnabled false
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+        encoding 'UTF-8'
+    }
+    packaging {
+        resources {
+            excludes += ['/META-INF/{AL2.0,LGPL2.1}']
+        }
+    }
+}
+
+dependencies {
+    implementation 'androidx.core:core:1.13.1'
+    // Android Auto / Automotive OS: šablony pro auto (kategorie POI)
+    implementation 'androidx.car.app:app:1.7.0'
+    // ML Kit: rozpoznávání textu přímo v telefonu (model je součástí aplikace)
+    implementation 'com.google.mlkit:text-recognition:16.0.1'
+}
+
+// Kompilace v rámci procesu Gradle (jednodušší a spolehlivější pro malý projekt)
+tasks.withType(JavaCompile).configureEach {
+    options.fork = false
+    options.incremental = false
+}
