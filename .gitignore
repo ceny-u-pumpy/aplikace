@@ -1,0 +1,24 @@
+# Podpisové klíče a tajemství – nikdy do repozitáře
+*.keystore
+*.jks
+*.p12
+keystore.properties
+.env
+.env.*
+secrets.properties
+
+# Místní nastavení
+local.properties
+
+# Sestavené soubory
+*.apk
+*.aab
+*.idsig
+build/
+app/build/
+.gradle/
+captures/
+
+# Systémové soubory
+.DS_Store
+Thumbs.db
